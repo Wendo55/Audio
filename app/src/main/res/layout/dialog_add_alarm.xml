@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- TimePicker -->
+        <TimePicker
+            android:id="@+id/timePickerDialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:timePickerMode="spinner"/>
+
+        <!-- Botón seleccionar audio -->
+        <Button
+            android:id="@+id/btnSelectAudioDialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar audio"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Días toggle estilo Samsung -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbDomingo"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="D"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbLunes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="L"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbMartes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="M"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbMiercoles"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="M"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbJueves"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="J"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbViernes"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="V"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/tbSabado"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="S"
+                android:checkable="true"
+                app:cornerRadius="24dp"
+                app:backgroundTint="@color/gray"
+                android:layout_margin="4dp"/>
+        </LinearLayout>
+
+        <!-- Botón agregar alarma -->
+        <Button
+            android:id="@+id/btnAddAlarmDialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar Alarma"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

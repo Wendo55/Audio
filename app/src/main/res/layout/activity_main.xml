@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mis Alarmas"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón + para mostrar panel de agregar alarma -->
+    <Button
+        android:id="@+id/btnShowAddAlarm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+ Agregar Alarma"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Panel para agregar alarma (oculto inicialmente) -->
+    <LinearLayout
+        android:id="@+id/layoutAddAlarm"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:padding="16dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginBottom="16dp">
+
+        <!-- TimePicker -->
+        <TimePicker
+            android:id="@+id/timePickerAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:timePickerMode="spinner"/>
+
+        <!-- Botón seleccionar audio -->
+        <Button
+            android:id="@+id/btnSelectAudio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar audio"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Días de la semana como CheckBoxes simples -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="8dp">
+
+            <CheckBox android:id="@+id/cbDomingo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="D" />
+            <CheckBox android:id="@+id/cbLunes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="L" />
+            <CheckBox android:id="@+id/cbMartes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M" />
+            <CheckBox android:id="@+id/cbMiercoles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M" />
+            <CheckBox android:id="@+id/cbJueves" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="J" />
+            <CheckBox android:id="@+id/cbViernes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="V" />
+            <CheckBox android:id="@+id/cbSabado" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S" />
+        </LinearLayout>
+
+        <!-- Botón agregar alarma -->
+        <Button
+            android:id="@+id/btnAddAlarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar"
+            android:layout_gravity="center_horizontal"/>
+    </LinearLayout>
+
+    <!-- RecyclerView para mostrar alarmas -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAlarms"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <Button
+        android:id="@+id/btnMostrarResumen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mostrar resumen"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>
